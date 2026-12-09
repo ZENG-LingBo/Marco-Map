@@ -1,0 +1,34 @@
+{
+ "_comment": "Written by hand on 9 Dec 2026. The image joins the two page photographs Prof. Caboara sent (Mongol Map A.tif, right half; Mongol Map B.tif, left half) with ../maps-dec09/scripts/merge_mongol.py. No texts yet: the names are to be transcribed and annotated next.",
+ "id": "yuan-jingshi-dadian",
+ "title": {
+  "zh": "元經世大典地理圖",
+  "en": "Map from the Yuan Statecraft Compendium (Jingshi dadian)"
+ },
+ "short": {
+  "en": "Yuan Jingshi dadian map (c. 1330)"
+ },
+ "creator": "Compiled for the Jingshi dadian of the Yuan court; reprinted by Wei Yuan in the Haiguo tuzhi",
+ "date": "c. 1330 (original); this print: Haiguo tuzhi, juan 3 (19th century)",
+ "notice": "Image only for now: the names on the map have not yet been transcribed or annotated. The two pages of the book were photographed separately and joined here; a narrow blank strip marks the fold between them.",
+ "catalogue": {
+  "repository": "Copy to be confirmed (photographs supplied by Prof. Caboara)",
+  "reference": "Wei Yuan 魏源, Haiguo tuzhi 海國圖志, juan 3, double-page woodcut headed 元經世大典地理圖",
+  "extent": "One map over two facing pages",
+  "digitised": "Two page photographs, straightened and joined: 3,765 × 2,500 px",
+  "credit": "Photographs supplied by Prof. Marco Caboara"
+ },
+ "description": "A grid map of the Mongol lands west of China, the Chagatai and Ilkhanate realms and the Golden Horde, from the Jingshi dadian 經世大典, the Yuan court's compendium of statecraft (completed 1331), as reprinted in Wei Yuan's Haiguo tuzhi 海國圖志. Each square of the grid is a fixed distance; place names are written in their squares in Chinese transcription, such as 撒馬耳干 Samarkand and 不花剌 Bukhara, and the corners are marked with the four directions.\nThe two halves were printed on facing pages. They have been straightened and joined, leaving a narrow blank strip where the fold of the book hides about one square of the grid.",
+ "views": [
+  {
+   "id": "map",
+   "label": {
+    "en": "Map"
+   },
+   "tileSource": "tiles/yuan-jingshi-dadian-map.dzi",
+   "width": 3765,
+   "height": 2500
+  }
+ ],
+ "annotations": []
+}

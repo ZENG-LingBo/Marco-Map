@@ -120,6 +120,56 @@
       }
     },
     {
+      "id": "fries-tartaria",
+      "page": "maps/fries-tartaria/",
+      "file": "data/fries-tartaria.json",
+      "title": {
+        "la": "Tab. mod. Tartarie",
+        "en": "Modern Map of Tartary"
+      },
+      "creator": "Anonymous manuscript, after Waldseemüller and Fries",
+      "date": "c. 1525",
+      "repository": "Frits Muller (private collection)",
+      "thumbnail": "img/fries-tartaria-thumb.jpg",
+      "summary": "Reading edition. A manuscript map of Tartary of about 1525, perhaps the first map of the region on its own: all 61 names and notes, each with its identification and source, and the Latin text on the back about Ambrogio Contarini's journey and the Tartars, in transcription, normalised text and translation, from the study of the sheet.",
+      "short": {
+        "en": "Tabula moderna Tartariae, c. 1525"
+      }
+    },
+    {
+      "id": "heyns-1577",
+      "page": "maps/heyns-1577/",
+      "file": "data/heyns-1577.json",
+      "title": {
+        "la": "Tartariae sive magni Chami regni typus",
+        "en": "Map of Tartary, or the Kingdom of the Great Khan"
+      },
+      "creator": "Pieter Heyns, after Abraham Ortelius",
+      "date": "Antwerp, 1577",
+      "repository": "Map: Bayerische Staatsbibliothek, Munich",
+      "thumbnail": "img/heyns-1577-thumb.jpg",
+      "summary": "Reading edition. The pocket version of Ortelius's Tartaria: its title, the notes on the Scythian Ocean and on Japan, a selection of names, and the atlas's description of Tartary in Latin and English, from Prof. Caboara's transcriptions.",
+      "short": {
+        "en": "Heyns, Tartary, 1577"
+      }
+    },
+    {
+      "id": "yuan-jingshi-dadian",
+      "file": "data/yuan-jingshi-dadian.json",
+      "title": {
+        "zh": "元經世大典地理圖",
+        "en": "Map from the Yuan Statecraft Compendium (Jingshi dadian)"
+      },
+      "creator": "Yuan court, reprinted in Wei Yuan's Haiguo tuzhi",
+      "date": "c. 1330",
+      "repository": "Copy to be confirmed",
+      "thumbnail": "img/yuan-jingshi-dadian-thumb.jpg",
+      "summary": "The Yuan grid map of the Mongol lands west of China, as reprinted in the Haiguo tuzhi, its two pages joined into one image. The names are to be transcribed and annotated next.",
+      "short": {
+        "en": "Yuan Jingshi dadian map, c. 1330"
+      }
+    },
+    {
       "id": "miller-1519",
       "file": "data/miller-1519.json",
       "title": {
