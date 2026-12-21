@@ -256,7 +256,8 @@ def names(people):
     return " and ".join([", ".join(people[:-1]), people[-1]]) if len(people) > 1 else "".join(people)
 
 
-def collection_page(m, prev, nxt, total):
+def collection_page(m, prev, nxt, total, reading=None):
+    """reading: the catalogue entry of a reading edition of this same map, if there is one."""
     mid = COLLECTION_PREFIX + str(m["n"])
     path = f"maps/{mid}/"
     name = collection_title(m)
@@ -285,8 +286,11 @@ def collection_page(m, prev, nxt, total):
             f"<p>{esc(name)}{', by ' + esc(by) if by else ''}, {esc(m['year'])}."
             f"{' Image: ' + esc(sources_text(m)) + '.' if m['sources'] else ''} "
             f"One of the {total} maps of Tartary in the TARTARY Project's collection at HKUST, catalogued on "
-            '<a href="https://tartary.vercel.app">tartary.vercel.app</a>. Its texts have not been transcribed yet.</p>',
-            '<nav class="prevnext">']
+            '<a href="https://tartary.vercel.app">tartary.vercel.app</a>.'
+            + (" Its texts have not been transcribed yet." if not reading else "") + "</p>"]
+    if reading:
+        body.append(f'<p class="links"><a class="btn" href="../{esc(reading["id"])}/">Read all its texts, transcribed and translated</a></p>')
+    body.append('<nav class="prevnext">')
     if prev:
         body.append(f'<a href="../{COLLECTION_PREFIX}{prev["n"]}/">‹ {esc(prev["year"])}: {esc(collection_title(prev))}</a>')
     if nxt:
@@ -326,7 +330,8 @@ def main():
         pages.append(reading_page(entry))
     maps = coll["maps"]
     for i, m in enumerate(maps):
-        pages.append(collection_page(m, maps[i - 1] if i else None, maps[i + 1] if i + 1 < len(maps) else None, len(maps)))
+        pages.append(collection_page(m, maps[i - 1] if i else None, maps[i + 1] if i + 1 < len(maps) else None, len(maps),
+                                     next((r for r in readings if r.get("collection") == m["n"]), None)))
     pages.insert(0, index_page(readings, coll))
 
     for p, text in pages:

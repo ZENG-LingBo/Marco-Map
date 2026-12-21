@@ -104,7 +104,8 @@
       // with no map named, open Ortelius's Tartary (the list is by date, and its oldest entries have no texts yet)
       var first = res[0].maps.filter(function (m) { return m.id === DEFAULT_MAP; })[0] || res[0].maps[0];
       var wanted = h.get('map') || qs.get('map') || first.id;
-      var entry = cat.maps.filter(function (m) { return m.id === wanted; })[0];
+      // a collection map that has a reading edition (its "collection" number) opens the edition
+      var entry = cat.maps.filter(function (m) { return m.id === wanted || COLLECTION_PREFIX + m.collection === wanted; })[0];
       var record = entry ? null : coll.maps.filter(function (m) { return COLLECTION_PREFIX + m.n === wanted; })[0];
       if (!entry && !record) entry = first;
       fillMapSelect(cat, coll, entry ? entry.id : wanted);
