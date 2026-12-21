@@ -14,6 +14,8 @@
   };
   /* Maps from the existing site's catalogue (data/collection.json) are addressed as #map=tartary-<n>. */
   var COLLECTION_PREFIX = 'tartary-';
+  /* The map the viewer opens when the address names none. */
+  var DEFAULT_MAP = 'ortelius-1570';
   /* The phone layout (the same query is in css/demo.css): narrow screens, and phones held sideways. */
   var PHONE = '(max-width: 768px), (max-height: 500px) and (pointer: coarse)';
 
@@ -94,12 +96,13 @@
       // maps in demo/private/ (not published: image rights not cleared) exist only where they were built
       fetch('private/catalogue.json').then(function (r) { return r.ok ? r.json() : { maps: [] }; }, function () { return { maps: [] }; })
     ]).then(function (res) {
-      var cat = { maps: res[2].maps.concat(res[0].maps) }, coll = res[1];
+      // oldest first, local maps in their place by date ("year" is the sort key; ties keep the file's order)
+      var cat = { maps: res[2].maps.concat(res[0].maps).sort(function (a, b) { return a.year - b.year; }) }, coll = res[1];
       state.catalogue = cat;
       var h = readHash();
       var qs = new URLSearchParams(location.search);
-      // with no map named, open the first published map, not a local one listed ahead of it
-      var first = res[0].maps[0];
+      // with no map named, open Ortelius's Tartary (the list is by date, and its oldest entries have no texts yet)
+      var first = res[0].maps.filter(function (m) { return m.id === DEFAULT_MAP; })[0] || res[0].maps[0];
       var wanted = h.get('map') || qs.get('map') || first.id;
       var entry = cat.maps.filter(function (m) { return m.id === wanted; })[0];
       var record = entry ? null : coll.maps.filter(function (m) { return COLLECTION_PREFIX + m.n === wanted; })[0];

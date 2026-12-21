@@ -57,7 +57,8 @@
       // the computer that built them, so on the public site this request fails and nothing is added
       var local = fetch('private/catalogue.json').then(function (r) { return r.ok ? r.json() : { maps: [] }; }, function () { return { maps: [] }; });
       Promise.all([fetch('data/catalogue.json').then(function (r) { return r.json(); }), local]).then(function (res) {
-        var cat = { maps: res[1].maps.concat(res[0].maps) };
+        // oldest first, local maps in their place by date ("year" is the sort key; ties keep the file's order)
+        var cat = { maps: res[1].maps.concat(res[0].maps).sort(function (a, b) { return a.year - b.year; }) };
         list.innerHTML = '';
         cat.maps.forEach(function (m) {
           var li = el('li');

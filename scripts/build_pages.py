@@ -320,7 +320,7 @@ def index_page(readings, coll):
 def main():
     catalogue = json.loads((DEMO / "data" / "catalogue.json").read_text(encoding="utf-8"))
     coll = json.loads((DEMO / "data" / "collection.json").read_text(encoding="utf-8"))
-    readings = [m for m in catalogue["maps"] if m.get("page")]
+    readings = sorted((m for m in catalogue["maps"] if m.get("page")), key=lambda m: m["year"])  # oldest first
     pages = []
     for entry in readings:
         pages.append(reading_page(entry))
