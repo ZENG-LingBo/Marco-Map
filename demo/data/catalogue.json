@@ -20,6 +20,25 @@
       }
     },
     {
+      "id": "kangnido-honkoji",
+      "imageOnly": true,
+      "page": "maps/kangnido-honkoji/",
+      "file": "data/kangnido-honkoji.json",
+      "title": {
+        "zh": "混一疆理歷代國都之圖",
+        "en": "Kangnido, the Korean world map of 1402 (Honkōji copy)"
+      },
+      "creator": "Kwon Kun, Yi Hoe and others, Korea",
+      "date": "1402; Edo-period copy",
+      "year": 1402,
+      "repository": "Honkōji temple, Shimabara",
+      "thumbnail": "img/kangnido-honkoji-thumb.jpg",
+      "summary": "Image only for now. A Korean map of the world from Africa to Japan, first made in 1402 from Chinese maps of the Mongol period: the large copy in the Honkōji temple, joined from 32 photographs.",
+      "short": {
+        "en": "Kangnido, 1402 (Honkōji copy)"
+      }
+    },
+    {
       "id": "miller-1519",
       "file": "data/miller-1519.json",
       "title": {

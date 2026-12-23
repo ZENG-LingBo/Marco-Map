@@ -1,0 +1,34 @@
+{
+ "_comment": "Written by hand on 23 Dec 2026. The image joins the 32 photographs Prof. Caboara sent (folder 'Honkoji Kangnido_Hyunhee') with the scripts in ../maps-dec23-kangnido/scripts/. No texts yet.",
+ "id": "kangnido-honkoji",
+ "title": {
+  "zh": "混一疆理歷代國都之圖",
+  "en": "Kangnido: Map of Integrated Lands and Regions of Historical Countries and Capitals"
+ },
+ "short": {
+  "en": "Honkōji copy, 1402"
+ },
+ "creator": "Kwon Kun, Yi Hoe and others, Korea; this copy made in Japan",
+ "date": "1402 (original); this copy: Edo period",
+ "notice": "Image only for now: the names on the map have not yet been transcribed or annotated. The map was photographed in 32 overlapping parts, which were joined here by computer and evened out in tone. A small patch at the bottom centre comes from a smaller photograph and is slightly less sharp.",
+ "catalogue": {
+  "repository": "Honkōji temple 本光寺, Shimabara, Nagasaki",
+  "reference": "Honkōji copy of the Honil gangni yeokdae gukdo jido 混一疆理歷代國都之圖",
+  "extent": "One sheet, colours on paper, about 220 × 280 cm",
+  "digitised": "32 photographs, straightened and joined: 14,798 × 11,742 px",
+  "credit": "Photographs supplied by Prof. Marco Caboara"
+ },
+ "description": "A Korean map of the known world, from Africa and Europe in the west to Korea and Japan in the east. The original was made in 1402 by Korean officials, who combined two Chinese maps of the Mongol period and added Korea and Japan. The original is lost, and this large copy, made in Japan in the Edo period, belongs to the Honkōji temple in Shimabara. The preface by Kwon Kun 權近 along the foot of the map explains how it was compiled.\nThe lists under the title name the capitals of earlier dynasties and the provinces and circuits of the Yuan. The western part of the map draws on Islamic geography, which reached China under the Mongols.",
+ "views": [
+  {
+   "id": "map",
+   "label": {
+    "en": "Map"
+   },
+   "tileSource": "tiles/kangnido-honkoji-map.dzi",
+   "width": 14798,
+   "height": 11742
+  }
+ ],
+ "annotations": []
+}

@@ -188,8 +188,8 @@ def reading_page(entry):
     orig_lang = next((l for l in ("la", "fr", "ru", "zh") if l in d["title"]), None)
     image, size = preview(d)
     english = all(a["text"].get("lang") == "en" for a in d["annotations"])
-    what = "transcription" if english else "transcription and translation"
-    title = f"{en} ({d['short']['en'].replace(', Tartary', '')}): {what} · Mapping Tartary"
+    what = "" if not d["annotations"] else ": transcription" if english else ": transcription and translation"  # "" for an image without texts yet
+    title = f"{en} ({d['short']['en'].replace(', Tartary', '')}){what} · Mapping Tartary"
     description = first_sentences(d["description"])
     quiet = set(d.get("quiet") or [])
     on_map = [a for a in d["annotations"] if a["view"] == "map" and a["category"] not in quiet]
@@ -207,7 +207,7 @@ def reading_page(entry):
         jsonld["dateCreated"] = year_of(entry["date"])
 
     viewer = f"../../viewer.html#map={mid}"
-    body = [crumbs(2, True), '<header class="masthead">', '<div class="kicker">Reading edition</div>', f"<h1>{esc(en)}</h1>"]
+    body = [crumbs(2, True), '<header class="masthead">', f'<div class="kicker">{"Reading edition" if d["annotations"] else "Map image"}</div>', f"<h1>{esc(en)}</h1>"]
     if orig_lang:
         body.append(f'<p class="orig" lang="{orig_lang}">{esc(d["title"][orig_lang])}</p>')
     body += [f'<p class="meta">{esc(d["creator"])} · {esc(d["date"])}</p>', "</header>",
@@ -224,9 +224,10 @@ def reading_page(entry):
     if cat.get("url"):
         body.append(f'<dt>Source</dt><dd><a href="{esc(cat["url"])}">{esc(cat["url"])}</a></dd>')
     body.append("</dl>")
-    body += [f'<h2 class="section-title">Texts on the map · {len(on_map)}</h2>', '<ol class="texts">']
-    body += [text_block(a, d) for a in on_map]
-    body.append("</ol>")
+    if on_map:
+        body += [f'<h2 class="section-title">Texts on the map · {len(on_map)}</h2>', '<ol class="texts">']
+        body += [text_block(a, d) for a in on_map]
+        body.append("</ol>")
     if on_back:
         body += [f'<h2 class="section-title">{esc(back_label or "On the back")} · {len(on_back)}</h2>', '<ol class="texts">']
         body += [text_block(a, d) for a in on_back]

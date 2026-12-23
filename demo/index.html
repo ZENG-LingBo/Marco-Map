@@ -77,7 +77,7 @@
           var links = el('div', 'links');
           var v = el('a', 'btn primary', 'Explore the map'); v.href = 'viewer.html#map=' + m.id;
           links.appendChild(v);
-          if (m.page) { var p = el('a', 'btn', 'Read all the texts'); p.href = m.page; links.appendChild(p); }
+          if (m.page) { var p = el('a', 'btn', m.imageOnly ? 'About this map' : 'Read all the texts'); p.href = m.page; links.appendChild(p); }
           if (m.story) { var s = el('a', 'btn', 'Read the narrative'); s.href = 'story.html?map=' + m.id; links.appendChild(s); }
           body.appendChild(links);
           li.appendChild(body);
