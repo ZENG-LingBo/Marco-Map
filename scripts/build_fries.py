@@ -138,11 +138,11 @@ def main(tables):
         "date": "c. 1525 (not before 1524)",
         "notice": "The transcriptions, identifications and translations are those of the study of this sheet sent by Prof. Caboara, not a machine reading. The boxes on the map were placed by eye and are approximate.",
         "catalogue": {
-            "repository": "Frits Muller (private collection)",
+            "repository": "Frits Muller",
             "reference": "Manuscript map in brown ink on a sheet of 40 × 54 cm folded into four pages; map 32 × 47 cm. Sheet number 27 on p. 1",
             "extent": "Map (pp. 2–3), and a Latin text on Ambrogio Contarini and the Tartars (pp. 1 and 4)",
             "digitised": f"Map {MAP_W:,} × {MAP_H:,} px; back {TEXT_W:,} × {TEXT_H:,} px (photographs supplied by Prof. Caboara)",
-            "credit": "Images: Frits Muller collection, by courtesy of Prof. Marco Caboara",
+            "credit": "Frits Muller",
         },
         "description": "\n".join([
             "A manuscript map headed TAB. MOD. TARTARIE, “Modern map of Tartary”, drawn in brown ink in a trapezoidal projection from 50° to 75° N. It reaches from Norway and the Baltic to the Caspian and the Syr Darya. According to the study of the sheet, it is the first map made of Tartary as a region of its own. Its names and notes are copied almost entirely from Waldseemüller's Carta marina of 1516, with additions from his world map of 1507, Ptolemy (Asia II and VII) and Pomponius Mela. It cannot be earlier than 1524, the year of the second edition of Ambrogio Contarini's travels, which it uses.",

@@ -3,6 +3,7 @@
   "maps": [
     {
       "id": "yuan-jingshi-dadian",
+      "page": "maps/yuan-jingshi-dadian/",
       "file": "data/yuan-jingshi-dadian.json",
       "title": {
         "zh": "元經世大典地理圖",
@@ -13,7 +14,7 @@
       "year": 1330,
       "repository": "Copy to be confirmed",
       "thumbnail": "img/yuan-jingshi-dadian-thumb.jpg",
-      "summary": "The Yuan grid map of the Mongol lands west of China, as reprinted in the Haiguo tuzhi, its two pages joined into one image. The names are to be transcribed and annotated next.",
+      "summary": "A first annotation. The Yuan grid map of the Mongol lands west of China, as reprinted in the Haiguo tuzhi: 96 places, regions and peoples from Dunhuang to Egypt, among them Otrar, Almalik and Samarkand, with the identifications of Emil Bretschneider (1876).",
       "short": {
         "en": "Yuan Jingshi dadian map, c. 1330"
       }
@@ -48,7 +49,7 @@
       "creator": "Anonymous manuscript, after Waldseemüller and Fries",
       "date": "c. 1525",
       "year": 1525,
-      "repository": "Frits Muller (private collection)",
+      "repository": "Frits Muller",
       "thumbnail": "img/fries-tartaria-thumb.jpg",
       "summary": "Reading edition. A manuscript map of Tartary of about 1525, perhaps the first map of the region on its own: all 61 names and notes, each with its identification and source, and the Latin text on the back about Ambrogio Contarini's journey and the Tartars, in transcription, normalised text and translation, from the study of the sheet.",
       "short": {
@@ -120,7 +121,7 @@
         "en": "Map of Tartary, or the Kingdom of the Great Khan"
       },
       "creator": "Pieter Heyns, after Abraham Ortelius",
-      "date": "Antwerp, 1577",
+      "date": "Antwerp, 1595 (first edition 1577)",
       "year": 1577,
       "collection": 187,
       "repository": "Map: Bayerische Staatsbibliothek, Munich",

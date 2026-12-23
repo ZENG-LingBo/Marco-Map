@@ -9,16 +9,17 @@
   "en": "Heyns, Tartary, 1577"
  },
  "creator": "Pieter Heyns, after Abraham Ortelius",
- "date": "Antwerp, 1577 (pocket atlas after Ortelius's Theatrum)",
+ "date": "Antwerp, 1595 (first edition 1577)",
  "notice": "The texts are Prof. Caboara's transcriptions and translations, made with an AI model (Claude) and revised by him. Only a selection of the names on the map is given. The boxes were placed by eye and are approximate.",
  "catalogue": {
   "repository": "Map: Bayerische Staatsbibliothek, Munich. Text page: from the PDF supplied by Prof. Caboara",
-  "reference": "Reduced version of Ortelius's Tartaria (1570), from the pocket atlas begun by Pieter Heyns and Philips Galle (Spieghel der werelt, Antwerp, 1577). The Munich copy is p. 99 (signature O3) of an edition with Latin text; edition to be confirmed",
+  "reference": "Reduced version of Ortelius's Tartaria (1570), from the pocket atlas begun by Pieter Heyns and Philips Galle (Spieghel der werelt, Antwerp, 1577). The Munich copy is p. 99 (signature O3) of the Antwerp edition of 1595, with Latin text",
   "extent": "Map, and the atlas text on Tartary",
   "digitised": "Map 1,655 × 1,283 px (Munich); text page 2,788 × 1,998 px",
-  "credit": "Map: Bayerische Staatsbibliothek München"
+  "credit": "Map: Bayerische Staatsbibliothek München",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb11165053?page=203"
  },
- "description": "A pocket-sized version of Ortelius's map of Tartary of 1570, engraved for the small atlas begun by Pieter Heyns in Antwerp in 1577. It keeps Ortelius's title, his note on the fresh-water Scythian Ocean after Pliny and Marco Polo, and his note on Japan, with America across the Strait of Anian.\nThe 3 texts and 25 of the names can be read in the panel. Turn the page for the atlas's description of Tartary, in Latin and English: the Tartars' hordes and customs, after Herberstein, and Tangut, Cathay, Cambalu and Quinsai after Marco Polo, Niccolò de' Conti and Odoric.",
+ "description": "A pocket-sized version of Ortelius's map of Tartary of 1570, engraved for the small atlas begun by Pieter Heyns in Antwerp in 1577 and shown here from the edition of 1595. It keeps Ortelius's title, his note on the fresh-water Scythian Ocean after Pliny and Marco Polo, and his note on Japan, with America across the Strait of Anian.\nThe 3 texts and 25 of the names can be read in the panel. Turn the page for the atlas's description of Tartary, in Latin and English: the Tartars' hordes and customs, after Herberstein, and Tangut, Cathay, Cambalu and Quinsai after Marco Polo, Niccolò de' Conti and Odoric.",
  "categories": {
   "toponym": "Names",
   "inscription": "Note",
